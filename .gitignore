@@ -171,3 +171,6 @@ cython_debug/
 .pypirc
 firebase-credentials.json
 firebase_encoded.txt
+
+# npm packages (the website loads Firebase from gstatic, so none are needed here)
+node_modules/
