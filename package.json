@@ -1,8 +1,0 @@
-{
-  "dependencies": {
-    "firebase": "^11.5.0"
-  },
-  "overrides": {
-    "@grpc/grpc-js": "^1.14.7"
-  }
-}
